@@ -96,7 +96,7 @@ version(LDC)
         }
         else
         {
-            *cast(bool*)p = val;
+            *cast(bool*)ptr = val;
         }
     }
 
@@ -118,7 +118,7 @@ version(LDC)
         }
         else
         {
-            return *cast(const(bool)*)p;
+            return *cast(const(bool)*)ptr;
         }
     }
 }
